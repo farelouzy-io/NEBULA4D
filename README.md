@@ -32,7 +32,7 @@ NEBULA can observe host network counters and local socket metadata for accessibl
 ### Windows PowerShell
 
 ```powershell
-cd nebula-4-deep
+cd NEBULA4D
 py -3 -m venv venv
 .\venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -51,7 +51,7 @@ If PowerShell blocks activation, use:
 ### Linux / macOS
 
 ```bash
-cd nebula-4-deep
+cd NEBULA4D
 python3 -m venv venv
 source venv/bin/activate
 python -m pip install --upgrade pip
@@ -65,7 +65,7 @@ python run.py
 Install Python in Termux, extract the project into a writable Termux directory, then:
 
 ```bash
-cd nebula-4-deep
+cd NEBULA4D
 python -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
