@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEBULA 4 DEEP</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">N</div><div><b>NEBULA <em>4 DEEP</em></b><small>LOCAL SERVER LAB</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav>
+      <button class="nav active" data-page="overview"><span>◫</span> Overview</button>
+      <button class="nav" data-page="server"><span>▣</span> Server Monitoring</button>
+      <button class="nav" data-page="network"><span>⌁</span> Network Monitoring</button>
+      <button class="nav" data-page="database"><span>▤</span> Database Management</button>
+      <button class="nav" data-page="api"><span>⌘</span> API Monitoring</button>
+      <button class="nav" data-page="traffic"><span>⇄</span> Request Inspector</button>
+      <button class="nav" data-page="files"><span>▱</span> File Manager</button>
+      <button class="nav" data-page="terminal"><span>›_</span> Terminal Lab</button>
+      <button class="nav" data-page="logs"><span>≡</span> Logs Viewer</button>
+      <button class="nav" data-page="env"><span>{ }</span> Environment</button>
+      <button class="nav" data-page="xml"><span>◇</span> Sitemap &amp; XML</button>
+    </nav>
+    <div class="sidebar-bottom"><span class="pulse"></span><div><b>LOCAL INSTANCE</b><small>Loopback only · 127.0.0.1</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="menuBtn">☰</button><div><div class="crumb">NEBULA / <b id="crumb">OVERVIEW</b></div><small id="clock">Loading local time...</small></div><div class="top-right"><span class="status"><i></i> SYSTEM ONLINE</span><div class="avatar">ND</div></div></header>
+    <section class="content">
+      <div class="page-head"><div><div class="eyebrow">INFRASTRUCTURE CONTROL CENTER</div><h1 id="pageTitle">System overview</h1><p id="pageDesc">Live visibility across your local server environment.</p></div><button class="refresh" onclick="refreshPage()">↻ <span>Refresh</span></button></div>
+      <div id="pageContent"><div class="loading">Initializing telemetry...</div></div>
+      <footer>NEBULA 4 DEEP <span>LOCAL OBSERVABILITY LAB</span><span id="footerTime"></span></footer>
+    </section>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>
